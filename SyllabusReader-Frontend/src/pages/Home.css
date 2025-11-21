@@ -1,0 +1,21 @@
+#searchBar {
+    position: absolute;
+    top: 50%;        /* 50% from the top */
+    left: 50%;       /* 50% from the left */
+    transform: translate(-50%, -50%);  /* pull it back by half its size */ 
+    width: 40%;      /* width in percentages */
+    padding: 1%;
+    font-size: 1.2rem;
+    border-radius: 8%;
+    border: 1px solid #ccc;
+    text-align: center;
+}
+
+#head {
+    margin-bottom: 50%;
+    font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+}
+
+#button2 {
+    margin-top: 0%;
+}
