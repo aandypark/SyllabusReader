@@ -12,10 +12,12 @@
 }
 
 #head {
+    margin-left: 50%;
     margin-bottom: 50%;
     font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
 }
 
 #button2 {
+    margin-left: 50%;
     margin-top: 0%;
 }
