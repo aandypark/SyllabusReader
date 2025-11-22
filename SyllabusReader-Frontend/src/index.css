@@ -69,3 +69,10 @@ button:focus-visible {
   }
 }
 
+nav {
+  position: fixed;
+  top: 0;
+  z-index: 1000;
+  margin-left: 50%;
+  margin-bottom: 50%;
+}

@@ -10,17 +10,19 @@ const home = () => {
   const handleClick = async () => {
     alert(input)
     try {
-      const reponse = await fetch('http://localhost:5000/api/text', {
-        method: 'POST',
-        headers: {'Content-Type': 'text/plain'}
-        });
-        const result = await Response.json();
-        console.log(result);
+      const response = await
+      fetch("http://localhost:5000/api/syllabus", {
+        method: "POST",
+        headers: {"Content-Type": "text/plain"},
+        body: input
+      })
+      .then()
+      .then(setInput(""))
       }
-      catch (error) {
-        console.log('Error: ', error);
-      }
+      catch(error) {
+      console.error("Error", error);
     }
+  }
     
   return (
     <div>
