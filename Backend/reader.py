@@ -1,6 +1,9 @@
 import os
 from groq import Groq
 
+with open('apiKey.txt') as file:
+    key = file.read()
+
 
 client = Groq(api_key=key)
 
