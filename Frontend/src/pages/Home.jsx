@@ -30,7 +30,7 @@ const home = () => {
   }
     
   return (
-    <div>
+    <div id="home">
       <div>
         <h1 id="head">
 
@@ -39,7 +39,7 @@ const home = () => {
 
         <h3>{parsedSyllabus.message}</h3>
         <pre>{parsedSyllabus.data}</pre>
-        
+
       <input type="text" id="searchBar" onChange={handleInput} value={input} />
       <button id="button2" onClick={handleClick}>Enter</button>
     </div>
