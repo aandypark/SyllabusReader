@@ -2,7 +2,7 @@ import React from 'react'
 import {useState} from 'react'
 
 
-const InputField = () => {
+const InputField = ({ onUpload }) => {
     const [uploadMethod, setUploadMethod] = useState('paste');
     const [text, setText] = useState('');
     const [parsedSyllabus, setSyllabus] = useState('');
@@ -21,6 +21,8 @@ const InputField = () => {
             setSyllabus(syllabusData);
 
             (setText(""));
+            //sets isUploaded to true so that the page shows the events and calendar in Home page
+            onUpload();
             }
         catch(error) {
             console.error("Error", error);
@@ -33,10 +35,10 @@ const InputField = () => {
         <h2 className="text-center m-y-2">Upload Your Syllabus</h2>
 
         <div className="flex justify-center items-center w-full h-10 m-x-3 bg-gray-500 rounded-2xl">
-                <button className="rounded w-50 border-2 border-black" onClick={() => setUploadMethod('paste')}>
+                <button className="rounded w-50 border-2 border-black bg-white" onClick={() => setUploadMethod('paste')}>
                     Paste Text
                 </button>
-                <button className="rounded w-50 border-2 border-black" onClick={() => setUploadMethod('upload')}>
+                <button className="rounded w-50 border-2 border-black bg-white" onClick={() => setUploadMethod('upload')}>
                     Upload a File
                 </button>
         </div>

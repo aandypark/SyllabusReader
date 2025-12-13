@@ -1,6 +1,5 @@
 import { useState } from 'react'
 import Home from './pages/Home'
-import Answer from './pages/Answer'
 import InputField from './components/InputField'
 import { BrowserRouter as Router, Routes, Route, Link } from 'react-router-dom';
 
@@ -14,7 +13,8 @@ function App() {
           <img />
         </div>
 
-        <InputField />
+        <Home />
+        
       </div>
   )
 }
