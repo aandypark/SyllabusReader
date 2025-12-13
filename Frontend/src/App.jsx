@@ -6,13 +6,14 @@ import { BrowserRouter as Router, Routes, Route, Link } from 'react-router-dom';
 
 function App() {
   return (
-      <div class="bg-blue-400">
-        <div class="bg-black">
-          <h1>
+      <div className="bg-blue-200 w-full h-full min-h-screen">
+        <div className="flex justify-center items-center">
+          <h1 className="text-center text-4xl my-4">
             Syllabus Calendar
           </h1>
           <img />
         </div>
+
         <InputField />
       </div>
   )
