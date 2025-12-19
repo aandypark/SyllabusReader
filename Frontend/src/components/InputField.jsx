@@ -31,28 +31,30 @@ const InputField = ({ onUpload }) => {
 
     return (
     <div className="flex justify-center items-center">
-      <div className="h-80 w-full p-1 bg-white border-2 border-gray-500 rounded-lg shadow-lg m-5">
-        <h2 className="text-center m-y-2">Upload Your Syllabus</h2>
+      <div className="h-full w-full px-3xl py-5 mx-10 bg-white border-2 border-gray-500 rounded-lg shadow-lg">
+        <h2 className="text-center my-2 text-2xl">Upload Your Syllabus</h2>
 
-        <div className="flex justify-center items-center w-full h-10 m-x-3 bg-gray-500 rounded-2xl">
-                <button className="rounded w-50 border-2 border-black bg-white" onClick={() => setUploadMethod('paste')}>
+        <div className="flex justify-center items-center max-w-md mx-auto h-10 bg-gray-500 rounded-2xl">
+                <button className="rounded w-32 border-2 border-black bg-white mx-2" onClick={() => setUploadMethod('paste')}>
                     Paste Text
                 </button>
-                <button className="rounded w-50 border-2 border-black bg-white" onClick={() => setUploadMethod('upload')}>
+                <button className="rounded w-32 border-2 border-black bg-white mx-2" onClick={() => setUploadMethod('upload')}>
                     Upload a File
                 </button>
         </div>
         <div className="flex justify-center items-center p-2">
             {uploadMethod == "paste" ? (
-                <input className="border-black border-2" type="text" onChange={(e) => {setText(e.target.value)}} value={text} />
+                <input className="w-full min-h-100 border-black border-2 bg-gray-200 rounded-lg p-10" type="text" onChange={(e) => {setText(e.target.value)}} value={text} />
             ) : (
                 <p>not</p>
             )}
         </div>
 
-        <button class="bg-amber-400 hover:border-blue-400" onClick={handleClick}>
-            Upload Syllabus
-        </button>
+        <div className="flex justify-center">
+          <button className="bg-amber-400 hover:border-blue-400 px-6 py-2 rounded" onClick={handleClick}>
+              Upload Syllabus
+          </button>
+        </div>
 
         <h3>{parsedSyllabus.message}</h3>
         <pre>{parsedSyllabus.data}</pre>
