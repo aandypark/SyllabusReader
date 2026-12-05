@@ -1,0 +1,7 @@
+Flask
+Flask-Cors
+groq
+google-api-python-client
+google-auth
+google-auth-oauthlib
+tzdata

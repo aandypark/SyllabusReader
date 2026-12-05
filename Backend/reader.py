@@ -3,7 +3,8 @@ from groq import Groq
 
 with open('apiKey.txt') as file:
     key = file.read()
-
+with open('prompt.txt') as file:
+    prompt = file.read()
 
 client = Groq(api_key=key)
 
@@ -12,11 +13,11 @@ syllabus = "ESE 123 Syllabus for fall 2025 Objectives: ESE123 is an introductory
 chat_completion = client.chat.completions.create(
     messages=[
         {
-            "role": "user",
-            "content": f"From this syllabus '{syllabus}', tell me when my classes are, dates for tests, breakdown of grades and lab hours if there are any ",
+            "role": "system",
+            "content": f"{prompt} {syllabus}",
         }
     ],
-    model="llama-3.3-70b-versatile",
+    model="openai/gpt-oss-120b",
 )
 
 print(chat_completion.choices[0].message.content)

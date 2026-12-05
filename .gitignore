@@ -1,2 +1,5 @@
 Backend/env/
 Backend/apiKey.txt
+Backend/credentials.json
+Backend/token.json
+GOOGLE_CALENDAR_SETUP.md

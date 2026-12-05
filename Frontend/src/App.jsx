@@ -1,20 +1,15 @@
-import { useState } from 'react'
 import Home from './pages/Home'
-import InputField from './components/InputField'
-import { BrowserRouter as Router, Routes, Route, Link } from 'react-router-dom';
 
 function App() {
   return (
-      <div className="bg-blue-200 w-full h-full min-h-screen">
-        <div className="flex justify-center items-center">
-          <h1 className="text-center text-4xl my-4">
-            Syllabus Calendar
-          </h1>
-          <img />
-        </div>
-
+      <div className="min-h-screen bg-slate-100 text-slate-900">
+        <header className="border-b border-slate-200 bg-white">
+          <div className="mx-auto max-w-5xl px-4 py-5">
+            <p className="text-sm font-medium uppercase tracking-wide text-blue-700">Syllabus Calendar</p>
+            <h1 className="mt-1 text-2xl font-semibold">Turn your syllabus into a schedule</h1>
+          </div>
+        </header>
         <Home />
-        
       </div>
   )
 }
